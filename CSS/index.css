@@ -42,8 +42,8 @@ nav{
 
 .logo img{width:150px;}
 nav a img{
-  width:60px;
-  height:60px;
+  width:40px;
+  height:40px;
   display: block;
   margin: 0 auto;
   transition:0.7s;
@@ -164,29 +164,40 @@ main:hover{background-image: url(../image/hero_default.png);}
 .s1-desc1 .ribon{
   margin: 50px;
   width: 500px;}
+.s1-desc1 .box{
+  width: 1400px;
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 30px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
 .s1-desc1 p{
   width:1400px;
   height:auto;
   margin: 10px;
   font-size: 26px;
   font-weight: 500;
-  background-color: #fff;
-  padding: 30px;
-  border-radius: 30px;
   color:#222;
-  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
-.s1-desc1 p em{
-  font-style: normal;
-  display:block;
-  padding: 0 0 30px 0;
+.s1-desc1 p:first-child{
   font-size: 32px;
+  width: 100%;
+  text-align: center;
   font-weight: 700;
   color:#86b32e;
   position: relative;
+  padding-bottom: 30px;
+/*   border: 1px solid #000; */
 }
-.s1-desc1 p em:after,
-.s1-desc1 p em:before{
+.s1-desc1 p:nth-child(2){
+  font-style: normal;
+  margin: auto;
+  font-size: 20px;
+  width: 900px;
+  padding-bottom: 20px;
+}
+.s1-desc1 p:first-child:after,
+.s1-desc1 p:first-child:before{
   content: '';
   position: absolute;
   background-image: url(../image/miniflower.png);
@@ -195,7 +206,7 @@ main:hover{background-image: url(../image/hero_default.png);}
   top:0;
   background-size: cover;
 }
-.s1-desc1 p em:before{left:280px;}
+.s1-desc1 p:first-child:before{left:280px;}
 
 #s1 .content{
   display: flex;
@@ -258,14 +269,13 @@ main:hover{background-image: url(../image/hero_default.png);}
 .text p{font-size: 20px;}
 
 .content .s1-desc2 {
-  font-size: 22px;
+  font-size: 20px;
   width: 600px;
   height: 600px;
   display: flex;
   justify-content: center; 
   align-items: center;  
-  background: url(../image/unnamed\ \(9\).png) no-repeat center  bottom,
-  url(../image/flowers.png) no-repeat center 60px, #fffeb5 ;
+  background: url(../image/unnamed\ \(9\).png) no-repeat center  bottom, #fffeb5 ;
   padding: 30px;
   border-radius: 50%;
   box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
@@ -305,7 +315,7 @@ main:hover{background-image: url(../image/hero_default.png);}
   font-style: normal;
   color:#2351e7;}
 .s2-desc1 p{
-  font-size: 26px;
+  font-size: 20px;
   font-weight: 500;
 }
 
@@ -378,7 +388,7 @@ transition:0.35s;
   transition: 0.5s;  
 }
 
-.content-reward1 p{background-color: #cbf2f8;}
+.content-reward1 p{background-color: #208d9e;}
 .content-reward1 p:before{
   content:'';
   position: absolute;
@@ -390,7 +400,7 @@ transition:0.35s;
   opacity: 0;
   transition: 0.35s;
 }
-.reward2 p{background-color: #a4dee7;}
+.reward2 p{background-color: #208d9e;}
 .reward2 p:before{
   content:'';
   position: absolute;
@@ -402,7 +412,7 @@ transition:0.35s;
   opacity: 0;
   transition: 0.35s;
 }
-.reward3 p{background-color: #ffffff;}
+.reward3 p{background-color: #208d9e;}
 .reward3 p:before{
   content:'';
   position: absolute;
@@ -414,7 +424,7 @@ transition:0.35s;
   opacity: 0;
   transition: 0.35s;
 }
-.reward4 p{background-color: #76c5d1;}
+.reward4 p{background-color: #208d9e;}
 .reward4 p:before{
   content:'';
   position: absolute;
@@ -438,7 +448,7 @@ transition:0.35s;
   opacity: 0;
   transition: 0.35s;
 }
-.reward6 p{background-color: #47a7b6;}
+.reward6 p{background-color: #208d9e;}
 .reward6 p:before{
   content:'';
   position: absolute;
