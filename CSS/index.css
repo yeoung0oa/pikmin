@@ -388,7 +388,10 @@ transition:0.35s;
   transition: 0.5s;  
 }
 
-.content-reward1 p{background-color: #208d9e;}
+.content-reward1 p, .content-reward2 p, .content-reward3 p{
+  background-color: #0d545f;
+  color:#fff;
+}
 .content-reward1 p:before{
   content:'';
   position: absolute;
@@ -400,7 +403,6 @@ transition:0.35s;
   opacity: 0;
   transition: 0.35s;
 }
-.reward2 p{background-color: #208d9e;}
 .reward2 p:before{
   content:'';
   position: absolute;
@@ -412,7 +414,6 @@ transition:0.35s;
   opacity: 0;
   transition: 0.35s;
 }
-.reward3 p{background-color: #208d9e;}
 .reward3 p:before{
   content:'';
   position: absolute;
@@ -424,7 +425,6 @@ transition:0.35s;
   opacity: 0;
   transition: 0.35s;
 }
-.reward4 p{background-color: #208d9e;}
 .reward4 p:before{
   content:'';
   position: absolute;
@@ -436,7 +436,6 @@ transition:0.35s;
   opacity: 0;
   transition: 1s;
 }
-.reward5 p{background-color: #208d9e;}
 .reward5 p:before{
   content:'';
   position: absolute;
@@ -448,7 +447,6 @@ transition:0.35s;
   opacity: 0;
   transition: 0.35s;
 }
-.reward6 p{background-color: #208d9e;}
 .reward6 p:before{
   content:'';
   position: absolute;
